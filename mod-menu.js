@@ -32,7 +32,7 @@
     infiniteStamina: false,
     noInterceptions: false,
     autoStiffArm: false,
-    playerSpeedMult: 1
+    playerSpeedMult: 1000
   });
   var frozenClock = null;
   var tickerMessageIndex = 0;
